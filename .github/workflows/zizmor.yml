@@ -39,3 +39,23 @@ jobs:
           persist-credentials: false
       - run: gh extension install github/gh-actions-lock --pin v0.4.1
       - run: gh actions-lock --verify
+
+  # Dependabot's PRs merge themselves once both checks above pass. They only
+  # bump actions (its 7-day cooldown holds back fresh releases). main has no
+  # ruleset (the blog writers push to it), so GitHub's auto-merge would merge
+  # before any check ran; this job waits for them instead. A GITHUB_TOKEN merge
+  # starts no workflows, so the daily scheduled build deploys it.
+  dependabot-merge:
+    needs: [zizmor, lockfile]
+    # The PR's author, not github.actor (re-runs and other events can carry a different actor).
+    if: github.event_name == 'pull_request' && github.event.pull_request.user.login == 'dependabot[bot]'
+    runs-on: ubuntu-slim
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Squash-merge
+        run: gh pr merge --squash "$PR_URL"
+        env:
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          GH_TOKEN: ${{ github.token }}
