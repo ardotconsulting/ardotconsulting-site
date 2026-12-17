@@ -278,6 +278,17 @@ Let's put some numbers on it. Say you have a 20-person team that needs three int
 
 The savings compound as your team grows. At 50 users, Retool Cloud costs $6,000+/year. Appsmith costs the same $120/year regardless of user count.
 
+## Try It Live
+
+We're running a live demo of Appsmith Community Edition on our lab infrastructure:
+
+- **Try the demo:** [appsmith.poc.ardotconsulting.com](https://appsmith.poc.ardotconsulting.com) — explore the Appsmith interface and build internal apps
+- **Source code:** [github.com/ardotconsulting/poc-appsmith](https://github.com/ardotconsulting/poc-appsmith) — Dockerfile and configuration
+
+The demo runs on a single container with MongoDB, Redis, and PostgreSQL embedded (fine for evaluation; use a dedicated database in production as described above).
+
+---
+
 ## Getting Started
 
 The fastest way to evaluate Appsmith is to spin it up on a VPS, connect it to a test database, and build one simple app. The Docker installation takes about 10 minutes. If it works for your use case, you can invest the time in setting up proper security, backups, and SSO. If it doesn't, you've spent $10 on a VPS and an hour of time.
