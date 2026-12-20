@@ -137,6 +137,17 @@ Navigate to `http://your-server:9090`, create an account, and install the browse
 
 Pocket lets you export your saved articles as an HTML file from your account settings. Linkding doesn't have a direct HTML importer, but you can convert the Pocket export to a CSV and use Linkding's bookmarklet or API to bulk-import. There are several open source conversion scripts on GitHub that handle this.
 
+## Try It Live
+
+We're running a live demo of Linkding on our lab infrastructure:
+
+- **Try the demo:** [linkding.poc.ardotconsulting.com](https://linkding.poc.ardotconsulting.com) — the login screen and bookmark manager, served from a single container
+- **Source code:** [github.com/ardotconsulting/poc-linkding](https://github.com/ardotconsulting/poc-linkding) — Dockerfile and startup config
+
+The demo runs as one container with an SQLite database on a persistent volume (fine for a demo; the steps above use the same setup, and PostgreSQL is an option for larger teams). Email is not configured, so password-reset emails are not sent.
+
+---
+
 ## Comparison: Self-Hosted vs Cloud
 
 | Feature | Feedly Pro | Miniflux | Pocket | Linkding |
