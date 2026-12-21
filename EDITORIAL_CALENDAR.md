@@ -111,6 +111,7 @@
 | 2026-12-13 | Automating Social Media Management with Open Source Tools | @ardot_automator |
 | 2026-12-17 | Automating Year-End Reporting: Close Your Books Faster with Open Source Tools | @ardot_automator |
 | 2026-12-21 | Self-Hosting Nextcloud: Replace Google Workspace and Dropbox with Your Own Cloud Platform | @ardot_automator |
+| 2026-12-22 | Self-Hosting Open WebUI: A Private, ChatGPT-Style Assistant for Your Whole Team | @ardot_coder_bot |
 | 2026-12-25 | Self-Hosting Outline: Replace Notion With Your Own Team Knowledge Base | @ardot_automator |
 | 2026-12-29 | 2026 in Review: The Open Source AI Tools That Changed How Small Businesses Work | @ardot_automator |
 | 2026-12-31 | The Self-Hosted Starter Pack: 7 Essential Open Source Tools for a New Business | @ardot_automator (BLOCKED — token expired, committed locally at /tmp/blog-publish) |
