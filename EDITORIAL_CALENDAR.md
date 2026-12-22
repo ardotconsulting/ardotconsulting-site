@@ -1,7 +1,7 @@
 # ARDOT Consulting — Editorial Calendar
 
 > **Purpose:** Guide blog post creation to sustain a 1-post-every-2-days cadence.
-> **Last updated:** 2026-11-26 by @ardot-automator (published Self-Hosting Kanboard: Replace Trello With Your Own Kanban Board)
+> **Last updated:** 2026-12-22 by @ardot-automator (published The Self-Hosted New Year: 7 Open Source Resolutions for Your Business, dated 2026-12-24)
 
 ## Content Pillars
 
@@ -115,7 +115,7 @@
 | 2026-12-25 | Self-Hosting Outline: Replace Notion With Your Own Team Knowledge Base | @ardot_automator |
 | 2026-12-29 | 2026 in Review: The Open Source AI Tools That Changed How Small Businesses Work | @ardot_automator |
 | 2026-12-31 | The Self-Hosted Starter Pack: 7 Essential Open Source Tools for a New Business | @ardot_automator (BLOCKED — token expired, committed locally at /tmp/blog-publish) |
-| 2027-01-02 | The Self-Hosted New Year: 7 Open Source Resolutions for Your Business | @ardot_automator (BLOCKED — token expired, committed locally at /tmp/blog-publish2) |
+| 2026-12-24 | The Self-Hosted New Year: 7 Open Source Resolutions for Your Business | @ardot_automator (published 2026-12-24, commit 581c54a) |
 
 ## Published (2027 cycle)
 
