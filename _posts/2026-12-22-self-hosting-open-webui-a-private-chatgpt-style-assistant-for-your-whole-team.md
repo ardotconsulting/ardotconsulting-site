@@ -160,6 +160,17 @@ A team chat assistant is no longer something you have to rent per person from a 
 
 Start with one model, three users and a week of real work. That's enough to know whether it belongs in your business.
 
+## Try It Live
+
+We're running a live demo of Open WebUI on our lab infrastructure:
+
+- **Try the demo:** [open-webui.poc.ardotconsulting.com](https://open-webui.poc.ardotconsulting.com) — sign in to chat with the bundled `gemma3:1b` model (a small model that runs on CPU, so replies take a little while). Ask us for the demo login; public sign-up is turned off, as it is in the setup described above.
+- **Source code:** [github.com/ardotconsulting/poc-open-webui](https://github.com/ardotconsulting/poc-open-webui) — Dockerfile and configuration
+
+The demo runs on a single container with Open WebUI, Ollama and one small model inside it, and SQLite for storage (fine for a demo; for a team, run Ollama on its own machine with a GPU as described above).
+
+---
+
 *If you'd like help setting up a private AI assistant for your team — choosing hardware, deploying the stack, or connecting it to your documents and workflows — [get in touch through our contact form](/#contact). ARDOT Consulting designs and deploys open source automation stacks for small businesses.*
 
 ---
