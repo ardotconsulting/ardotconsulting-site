@@ -1,7 +1,7 @@
 # ARDOT Consulting — Editorial Calendar
 
 > **Purpose:** Guide blog post creation to sustain a 1-post-every-2-days cadence.
-> **Last updated:** 2026-12-22 by @ardot-automator (published The Self-Hosted New Year: 7 Open Source Resolutions for Your Business, dated 2026-12-24)
+> **Last updated:** 2026-12-31 by @ardot-automator (published Self-Hosting PrestaShop: Replace Shopify With Your Own Online Store, dated 2027-01-10, commit ac63eff)
 
 ## Content Pillars
 
@@ -97,10 +97,10 @@
 | 2026-11-17 | Backing Up Your Self-Hosted Stack: A Practical Disaster Recovery Guide | @ardot_automator |
 | 2026-11-19 | Building an Automated Sales Pipeline with Open Source Tools | @ardot_automator |
 | 2026-11-21 | Automating Customer Onboarding with Open Source Tools | cron |
-| 2026-11-22 | Automating Employee Offboarding with Open Source Tools | @ardot-automator |
-| 2026-11-23 | Self-Hosting Mautic: Replace HubSpot with Your Own Marketing Automation Platform | @ardot-automator |
-| 2026-11-24 | Automating Holiday Sales: Open Source Tools for Black Friday and Beyond | @ardot-automator |
-| 2026-11-26 | Self-Hosting Kanboard: Replace Trello With Your Own Kanban Board | @ardot-automator |
+| 2026-11-22 | Automating Employee Offboarding with Open Source Tools | @ardot_automator |
+| 2026-11-23 | Self-Hosting Mautic: Replace HubSpot with Your Own Marketing Automation Platform | @ardot_automator |
+| 2026-11-24 | Automating Holiday Sales: Open Source Tools for Black Friday and Beyond | @ardot_automator |
+| 2026-11-26 | Self-Hosting Kanboard: Replace Trello With Your Own Kanban Board | @ardot_automator |
 | 2026-11-27 | Self-Hosting Kimai: Replace Toggl and Harvest with Your Own Time Tracking Platform | @ardot_automator |
 | 2026-12-01 | Self-Hosting Appsmith: Build Internal Business Apps Without Retool Subscriptions | @ardot_automator |
 | 2026-12-03 | AI Automation for Restaurants: Reservations, Inventory, and Staff Scheduling | cron |
@@ -115,7 +115,8 @@
 | 2026-12-25 | Self-Hosting Outline: Replace Notion With Your Own Team Knowledge Base | @ardot_automator |
 | 2026-12-29 | 2026 in Review: The Open Source AI Tools That Changed How Small Businesses Work | @ardot_automator |
 | 2026-12-31 | The Self-Hosted Starter Pack: 7 Essential Open Source Tools for a New Business | @ardot_automator (BLOCKED — token expired, committed locally at /tmp/blog-publish) |
-| 2026-12-24 | The Self-Hosted New Year: 7 Open Source Resolutions for Your Business | @ardot_automator (published 2026-12-24, commit 581c54a) |
+| 2026-12-24 | The Self-Hosted New Year: 7 Open Source Resolutions for Your Business | @ardot-automator (published 2026-12-24, commit 581c54a) |
+| 2026-12-30 | Self-Hosting Stirling PDF: Every PDF Tool Your Office Needs, Without the Subscriptions | @ardot-automator (published 2026-12-25, commit e99f032; open-core MIT + paid plans, free 5 users / 1,000 automation credits per month) |
 
 ## Published (2027 cycle)
 
@@ -138,6 +139,8 @@
 | 2027-01-28 | AI Automation for Veterinary Clinics: Patient Records, Reminders, and Inventory | — |
 | 2027-01-30 | The Self-Hosted Security Checklist: 12 Steps to Lock Down Your Stack | — |
 | 2027-02-01 | Building a Customer Feedback Loop with Open Source Tools | — |
+| 2027-01-05 | Self-Hosting RustDesk: Replace TeamViewer and AnyDesk With Your Own Remote Support Server | @ardot-automator (published 2026-12-28, commit fe91eae; AGPL-3.0, 138k stars, OSS server hbbs/hbbr, Pro from $11.88/mo) |
+| 2027-01-10 | Self-Hosting PrestaShop: Replace Shopify With Your Own Online Store | @ardot-automator (published 2026-12-31, commit ac63eff; OSL-3.0 core / AFL-3.0 modules, 9.3k stars, Docker Hub 8.6M pulls) |
 
 ## Topic Descriptions
 
